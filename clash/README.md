@@ -1,1 +1,1 @@
-readme是占位符
+格式照抄的https://wiki.metacubex.one/config/rule-providers/content/
