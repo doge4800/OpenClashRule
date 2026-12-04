@@ -1,6 +1,7 @@
 payload:
   # LyricifyAPP
   # https://lyricify.app/zh-cn/
+  # 大陆可以直连
   - DOMAIN-SUFFIX,lyricify.app
   - DOMAIN-SUFFIX,zhwkr.co.uk
   - DOMAIN-SUFFIX,zhwkr.cn
