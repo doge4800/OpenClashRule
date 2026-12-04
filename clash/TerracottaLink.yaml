@@ -1,0 +1,6 @@
+payload:
+  # Minecraft第三方启动器陶瓦联机
+  # 大陆可以直连
+  - DOMAIN-SUFFIX,zkf.workers.dev
+  - DOMAIN-SUFFIX,zkitefly.eu.org
+  - DOMAIN-SUFFIX,easytier.top
