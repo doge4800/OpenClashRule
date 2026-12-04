@@ -9,3 +9,7 @@ payload:
   - DOMAIN-SUFFIX,push.hicloud.com
   - DOMAIN-SUFFIX,push.dbankcloud.cn
   - DOMAIN-SUFFIX,push.dbankcloud.com
+  - DOMAIN-SUFFIX,connectivitycheck.platform.hicloud.cn
+  - DOMAIN-SUFFIX,connectivitycheck.platform.hicloud.com
+  - DOMAIN-SUFFIX,connectivitycheck.cbg-app.huawei.cn
+  - DOMAIN-SUFFIX,connectivitycheck.cbg-app.huawei.com
